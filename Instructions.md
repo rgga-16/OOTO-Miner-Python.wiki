@@ -8,6 +8,8 @@
 
 ## 2. Upload your dataset.
 
+![](https://imgur.com/1TOUSQa)
+
 This dataset will be the entire dataset that you have and ****will be used as the population****, and its file type should be ****.csv****. 
 The sample groups will be taken from this population dataset.
 

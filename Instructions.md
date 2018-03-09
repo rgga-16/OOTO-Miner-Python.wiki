@@ -8,8 +8,6 @@
 
 ## 2. Upload your dataset.
 
-![population](OOTO-Miner-Python/images/upload population.png)
-
 This dataset will be the entire dataset that you have and ****will be used as the population****, and its file type should be ****.csv****. 
 The sample groups will be taken from this population dataset.
 

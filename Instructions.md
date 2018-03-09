@@ -36,6 +36,6 @@ The sample groups will be taken from this population dataset.
 ## 4. Start testing
 
 You can either immediately test what you inputted, or you can queue it if you want to conduct multiple tests.
-
+You will be prompted when the test/s are complete and what the results files are called. 
 
 

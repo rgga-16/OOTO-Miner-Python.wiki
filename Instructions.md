@@ -11,7 +11,7 @@
 This dataset will be the entire dataset that you have and ****will be used as the population****, and its file type should be ****.csv****. 
 The sample groups will be taken from this population dataset.
 
-## 3. Input the necessary requirements based on the test you selected
+## 3. Input the requirements based on the test you selected
 
 ### Chi-Test
 
